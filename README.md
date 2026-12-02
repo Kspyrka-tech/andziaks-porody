@@ -1,7 +1,9 @@
 # [Tytuł projektu]
 
 **Zespół:** Karolina Spyrka
+
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
+
 **Strona projektu:** https://kspyrka-tech.github.io/recenzje-lalki/
 
 > [!NOTE]
