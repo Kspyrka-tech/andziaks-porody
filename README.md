@@ -1,8 +1,10 @@
 # [Tytuł projektu]
 
-**Zespół:** [imię i nazwisko], [imię i nazwisko]
+**Zespół:** Karolina Spyrka
+
 **Zajęcia:** Nowa humanistyka, kulturoznawstwo, studia magisterskie
-**Strona projektu:** [adres z GitHub Pages, np. https://nazwa-konta.github.io/nazwa-repozytorium/]
+
+**Strona projektu:** https://kspyrka-tech.github.io/recenzje-lalki/
 
 > [!NOTE]
 > **Na laboratorium:** instrukcje krok po kroku są w [podręczniku laboratorium](docs/podrecznik/README.md).
